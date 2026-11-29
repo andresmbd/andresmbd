@@ -3,62 +3,99 @@
   <desc id="desc">Minimal animated banner in petroleum blue and cool gray.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#102d36"/><stop offset="1" stop-color="#26343a"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="-.08 0;.08 0;-.08 0" dur="32s" repeatCount="indefinite"/>
+      <stop offset="0" stop-color="#102d36" /><stop offset="1" stop-color="#26343a" />
+      <animateTransform attributeName="gradientTransform" type="translate" values="-.08 0;.08 0;-.08 0" dur="32s" repeatCount="indefinite" />
     </linearGradient>
     <radialGradient id="ambient">
-      <stop offset="0" stop-color="#4d8a91" stop-opacity=".18"/>
-      <stop offset="1" stop-color="#4d8a91" stop-opacity="0"/>
+      <stop offset="0" stop-color="#4d8a91" stop-opacity=".18" />
+      <stop offset="1" stop-color="#4d8a91" stop-opacity="0" />
     </radialGradient>
-  </defs>
-  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
-  <ellipse cx="0" cy="150" rx="390" ry="190" fill="url(#ambient)">
-    <animate attributeName="cx" values="0;1200;0" dur="36s" repeatCount="indefinite"/>
-  </ellipse>
-  <path d="M0 238 C250 212 420 266 650 238 S980 210 1200 238" fill="none" stroke="#91a0a3" stroke-opacity=".12"/>
-  <path d="M0 247 C250 221 420 275 650 247 S980 219 1200 247" fill="none" stroke="#4d8a91" stroke-opacity=".18"/>
 
+    
+    <g id="layer-top">
+      <path d="M164 111 193 95 222 111 193 127Z" fill="#4d8a91" fill-opacity=".38" />
+      <path d="M164 111 193 127 193 137 164 121Z" fill="#26343a" />
+      <path d="M193 127 222 111 222 121 193 137Z" fill="#102d36" />
+    </g>
+
+    
+    <g id="layer-mid">
+      <path d="M164 145 193 129 222 145 193 161Z" fill="#4d8a91" fill-opacity=".38" />
+      <path d="M164 145 193 161 193 171 164 155Z" fill="#26343a" />
+      <path d="M193 161 222 145 222 155 193 171Z" fill="#102d36" />
+    </g>
+
+    
+    <g id="layer-bot">
+      <path d="M164 179 193 163 222 179 193 195Z" fill="#4d8a91" fill-opacity=".38" />
+      <path d="M164 179 193 195 193 205 164 189Z" fill="#26343a" />
+      <path d="M193 195 222 179 222 189 193 205Z" fill="#102d36" />
+    </g>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)" />
+  <ellipse cx="0" cy="150" rx="390" ry="190" fill="url(#ambient)">
+    <animate attributeName="cx" values="0;1200;0" dur="36s" repeatCount="indefinite" />
+  </ellipse>
+  <path d="M0 238 C250 212 420 266 650 238 S980 210 1200 238" fill="none" stroke="#91a0a3" stroke-opacity=".12" />
+  <path d="M0 247 C250 221 420 275 650 247 S980 219 1200 247" fill="none" stroke="#4d8a91" stroke-opacity=".18" />
+
+  
   <g stroke="#7d9da1" stroke-width="1.5" stroke-linejoin="round" opacity=".72">
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="20s" repeatCount="indefinite"/>
-      <path d="M164 111 193 95 222 111 193 127Z" fill="#4d8a91" fill-opacity=".38"/>
-      <path d="M164 111 193 127 193 137 164 121Z" fill="#26343a"/>
-      <path d="M193 127 222 111 222 121 193 137Z" fill="#102d36"/>
-      <path d="M164 145 193 129 222 145 193 161Z" fill="#4d8a91" fill-opacity=".38"/>
-      <path d="M164 145 193 161 193 171 164 155Z" fill="#26343a"/>
-      <path d="M193 161 222 145 222 155 193 171Z" fill="#102d36"/>
-      <path d="M164 179 193 163 222 179 193 195Z" fill="#4d8a91" fill-opacity=".38"/>
-      <path d="M164 179 193 195 193 205 164 189Z" fill="#26343a"/>
-      <path d="M193 195 222 179 222 189 193 205Z" fill="#102d36"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="20s" repeatCount="indefinite" />
+
+      
+      <g>
+        <animateTransform attributeName="transform" type="translate" calcMode="spline" keySplines=".22 1 .36 1; .42 0 .58 1; .55 0 .45 1" keyTimes="0; .06; .83; .90" values="0 -28; 0 0; 0 0; 0 -28" dur="14s" repeatCount="indefinite" />
+        <animate attributeName="opacity" keyTimes="0; .05; .83; .89; 1" values="0; 1; 1; 0; 0" dur="14s" repeatCount="indefinite" />
+        <use href="#layer-top" />
+      </g>
+
+      
+      <g>
+        <animateTransform attributeName="transform" type="translate" calcMode="spline" keySplines=".42 0 .58 1; .22 1 .36 1; .42 0 .58 1; .55 0 .45 1" keyTimes="0; .04; .09; .86; .93" values="0 -28; 0 -28; 0 0; 0 0; 0 -28" dur="14s" repeatCount="indefinite" />
+        <animate attributeName="opacity" keyTimes="0; .04; .08; .86; .92; 1" values="0; 0; 1; 1; 0; 0" dur="14s" repeatCount="indefinite" />
+        <use href="#layer-mid" />
+      </g>
+
+      
+      <g>
+        <animateTransform attributeName="transform" type="translate" calcMode="spline" keySplines=".42 0 .58 1; .22 1 .36 1; .42 0 .58 1; .55 0 .45 1" keyTimes="0; .07; .12; .89; .96" values="0 -28; 0 -28; 0 0; 0 0; 0 -28" dur="14s" repeatCount="indefinite" />
+        <animate attributeName="opacity" keyTimes="0; .07; .11; .89; .95; 1" values="0; 0; 1; 1; 0; 0" dur="14s" repeatCount="indefinite" />
+        <use href="#layer-bot" />
+      </g>
     </g>
+
     <g fill="none">
-      <animateTransform attributeName="transform" type="rotate" values="0 1007 150;360 1007 150" dur="32s" repeatCount="indefinite"/>
-      <path d="M1007 72 1075 111 1075 189 1007 228 939 189 939 111Z" stroke="#7d9da1" stroke-width="2"/>
-      <path d="M1007 88 1061 119 1061 181 1007 212 953 181 953 119Z" stroke="#4d8a91" stroke-opacity=".7"/>
-      <path d="M1007 103 1048 127 1048 173 1007 197 966 173 966 127Z" stroke="#aebabc" stroke-opacity=".45"/>
+      <animateTransform attributeName="transform" type="rotate" values="0 1007 150;360 1007 150" dur="32s" repeatCount="indefinite" />
+      <path d="M1007 72 1075 111 1075 189 1007 228 939 189 939 111Z" stroke="#7d9da1" stroke-width="2" />
+      <path d="M1007 88 1061 119 1061 181 1007 212 953 181 953 119Z" stroke="#4d8a91" stroke-opacity=".7" />
+      <path d="M1007 103 1048 127 1048 173 1007 197 966 173 966 127Z" stroke="#aebabc" stroke-opacity=".45" />
     </g>
   </g>
 
-  <g font-family="'Courier New', monospace" fill="#d7e0e1" font-size="48" font-weight="700">
+  <g font-family="&#39;Courier New&#39;, monospace" fill="#d7e0e1" font-size="48" font-weight="700">
     <text y="137" text-anchor="start">
-      <tspan x="398">A<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.005;.025;.94;1" dur="20s" repeatCount="indefinite"/></tspan>
-      <tspan x="427">n<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.025;.045;.94;1" dur="20s" repeatCount="indefinite"/></tspan>
-      <tspan x="456">d<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.045;.065;.94;1" dur="20s" repeatCount="indefinite"/></tspan>
-      <tspan x="485">r<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.065;.085;.94;1" dur="20s" repeatCount="indefinite"/></tspan>
-      <tspan x="514">e<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.085;.105;.94;1" dur="20s" repeatCount="indefinite"/></tspan>
-      <tspan x="543">s<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.105;.125;.94;1" dur="20s" repeatCount="indefinite"/></tspan>
-      <tspan x="572"> <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.125;.145;.94;1" dur="20s" repeatCount="indefinite"/></tspan>
-      <tspan x="601">B<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.145;.165;.94;1" dur="20s" repeatCount="indefinite"/></tspan>
-      <tspan x="630">a<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.165;.185;.94;1" dur="20s" repeatCount="indefinite"/></tspan>
-      <tspan x="659">r<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.185;.205;.94;1" dur="20s" repeatCount="indefinite"/></tspan>
-      <tspan x="688">r<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.205;.225;.94;1" dur="20s" repeatCount="indefinite"/></tspan>
-      <tspan x="717">i<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.225;.245;.94;1" dur="20s" repeatCount="indefinite"/></tspan>
-      <tspan x="746">o<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.245;.265;.94;1" dur="20s" repeatCount="indefinite"/></tspan>
-      <tspan x="775">s<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.265;.285;.94;1" dur="20s" repeatCount="indefinite"/></tspan>
+      <tspan x="398">A<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.005;.025;.94;1" dur="20s" repeatCount="indefinite" /></tspan>
+      <tspan x="427">n<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.025;.045;.94;1" dur="20s" repeatCount="indefinite" /></tspan>
+      <tspan x="456">d<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.045;.065;.94;1" dur="20s" repeatCount="indefinite" /></tspan>
+      <tspan x="485">r<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.065;.085;.94;1" dur="20s" repeatCount="indefinite" /></tspan>
+      <tspan x="514">e<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.085;.105;.94;1" dur="20s" repeatCount="indefinite" /></tspan>
+      <tspan x="543">s<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.105;.125;.94;1" dur="20s" repeatCount="indefinite" /></tspan>
+      <tspan x="572"> <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.125;.145;.94;1" dur="20s" repeatCount="indefinite" /></tspan>
+      <tspan x="601">B<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.145;.165;.94;1" dur="20s" repeatCount="indefinite" /></tspan>
+      <tspan x="630">a<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.165;.185;.94;1" dur="20s" repeatCount="indefinite" /></tspan>
+      <tspan x="659">r<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.185;.205;.94;1" dur="20s" repeatCount="indefinite" /></tspan>
+      <tspan x="688">r<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.205;.225;.94;1" dur="20s" repeatCount="indefinite" /></tspan>
+      <tspan x="717">i<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.225;.245;.94;1" dur="20s" repeatCount="indefinite" /></tspan>
+      <tspan x="746">o<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.245;.265;.94;1" dur="20s" repeatCount="indefinite" /></tspan>
+      <tspan x="775">s<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.265;.285;.94;1" dur="20s" repeatCount="indefinite" /></tspan>
     </text>
+
     <text x="600" y="184" text-anchor="middle" font-size="20" letter-spacing="2" fill="#aebabc" opacity="0">
       Full Stack Dev | Junior
-      <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;.015;.94;.98;1" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.285;.94;1" dur="20s" repeatCount="indefinite" />
     </text>
   </g>
 </svg>
