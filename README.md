@@ -16,23 +16,27 @@ I am a **Junior Full Stack Software Developer** passionate about building functi
 
 ### 🧰 Tech Stack
 
-#### Languages
+<div align="center">
+
+<h4>Languages</h4>
 <img src="https://skillicons.dev/icons?i=java,py,js" alt="Java, Python, JavaScript" />
 
-#### Backend & Data
+<h4>Backend &amp; Data</h4>
 <img src="https://skillicons.dev/icons?i=spring,nodejs,fastapi,postgres,mongodb" alt="Spring, Node.js, FastAPI, PostgreSQL, MongoDB" />
 <img src="https://cdn.simpleicons.org/apachespark" height="48" alt="Apache Spark" />
 
-#### Frontend
+<h4>Frontend</h4>
 <img src="https://skillicons.dev/icons?i=angular,html,css,tailwind,vite" alt="Angular, HTML, CSS, Tailwind CSS, Vite" />
 
-#### Tools
+<h4>Tools</h4>
 <img src="https://skillicons.dev/icons?i=docker,maven,linux,git,aws" alt="Docker, Maven, Linux, Git, AWS" />
 
-#### IDEs & API Tools
+<h4>IDEs &amp; API Tools</h4>
 <img src="https://skillicons.dev/icons?i=postman,idea,vscode" alt="Postman, IntelliJ IDEA, Visual Studio Code" />
 <img src="https://cdn.simpleicons.org/apachenetbeanside" height="48" alt="Apache NetBeans" />
 <img src="https://cdn.simpleicons.org/swagger" height="48" alt="Swagger" />
+
+</div>
 
 ---
 
