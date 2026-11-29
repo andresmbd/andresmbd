@@ -16,27 +16,36 @@ I am a **Junior Full Stack Software Developer** passionate about building functi
 
 ### 🧰 Tech Stack
 
-<div align="center">
 
-<h4>Languages</h4>
-<img src="https://skillicons.dev/icons?i=java,py,js" alt="Java, Python, JavaScript" />
 
-<h4>Backend &amp; Data</h4>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,fastapi,postgres,mongodb" alt="Spring, Node.js, FastAPI, PostgreSQL, MongoDB" />
-<img src="https://cdn.simpleicons.org/apachespark" height="48" alt="Apache Spark" />
+<h3>Languages: </h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,py,js" alt="Java, Python, JavaScript" />
+<p>
 
-<h4>Frontend</h4>
-<img src="https://skillicons.dev/icons?i=angular,html,css,tailwind,vite" alt="Angular, HTML, CSS, Tailwind CSS, Vite" />
+<h3>Backend &amp; Data: </h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,fastapi,postgres,mongodb" alt="Spring, Node.js, FastAPI, PostgreSQL, MongoDB" />
+  <img src="https://cdn.simpleicons.org/apachespark" height="48" alt="Apache Spark" />
+<p>
 
-<h4>Tools</h4>
-<img src="https://skillicons.dev/icons?i=docker,maven,linux,git,aws" alt="Docker, Maven, Linux, Git, AWS" />
+<h3>Frontend: </h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=angular,html,css,tailwind,vite" alt="Angular, HTML, CSS, Tailwind CSS, Vite" />
+<p>
 
-<h4>IDEs &amp; API Tools</h4>
-<img src="https://skillicons.dev/icons?i=postman,idea,vscode" alt="Postman, IntelliJ IDEA, Visual Studio Code" />
-<img src="https://cdn.simpleicons.org/apachenetbeanside" height="48" alt="Apache NetBeans" />
-<img src="https://cdn.simpleicons.org/swagger" height="48" alt="Swagger" />
+<h3>Tools: </h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,maven,linux,git,aws" alt="Docker, Maven, Linux, Git, AWS" />
+<p>
 
-</div>
+<h3>IDEs &amp; API Tools: </h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postman,idea,vscode" alt="Postman, IntelliJ IDEA, Visual Studio Code" />
+  <img src="https://cdn.simpleicons.org/apachenetbeanside" height="48" alt="Apache NetBeans" />
+  <img src="https://cdn.simpleicons.org/swagger" height="48" alt="Swagger" />
+<p>
+
 
 ---
 
